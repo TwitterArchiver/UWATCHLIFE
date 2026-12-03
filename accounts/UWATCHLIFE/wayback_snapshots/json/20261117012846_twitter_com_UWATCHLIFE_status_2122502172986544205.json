@@ -1,0 +1,277 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2044496192734666752",
+    "conversation_id": "2122502172986544205",
+    "created_at": "2026-11-17T01:28:46.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T02:28:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122502172986544205"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2077732421488054272",
+          "start": 3,
+          "username": "FreePGBPlz"
+        }
+      ],
+      "urls": [
+        {
+          "description": "From breaking news and entertainment to sports and politics, get the full story with all the live commentary.",
+          "display_url": "x.com/i/chat/group_j…",
+          "end": 140,
+          "expanded_url": "https://x.com/i/chat/group_join/g2117874904523755888/ahxyjzK5kz",
+          "images": [
+            {
+              "height": 1024,
+              "url": "https://pbs.twimg.com/news_img/2122187684462338048/6rwlM7yH?format=png&name=orig",
+              "width": 1024
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2122187684462338048/6rwlM7yH?format=png&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 117,
+          "status": 200,
+          "title": "X. It’s what’s happening",
+          "unwound_url": "https://x.com/",
+          "url": "https://t.co/IdV0r7GVgj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122502172986544205",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117877988419375181",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @FreePGBPlz: 很抱歉沉寂许久，如今PGB今日正式复活！目前无法提供各种美味的土特色食品，非常抱歉。不过在一周后，沉寂许久的平壤美味槟榔有可能重新回归，敬请期待。\n\n如今我们预先开设推特群组，以供大家的交流。\n↓↓↓\nhttps://t.co/IdV0r7GVgj"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2044496192734666752",
+        "conversation_id": "2122502172986544205",
+        "created_at": "2026-11-17T01:28:46.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T02:28:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122502172986544205"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2077732421488054272",
+              "start": 3,
+              "username": "FreePGBPlz"
+            }
+          ],
+          "urls": [
+            {
+              "description": "From breaking news and entertainment to sports and politics, get the full story with all the live commentary.",
+              "display_url": "x.com/i/chat/group_j…",
+              "end": 140,
+              "expanded_url": "https://x.com/i/chat/group_join/g2117874904523755888/ahxyjzK5kz",
+              "images": [
+                {
+                  "height": 1024,
+                  "url": "https://pbs.twimg.com/news_img/2122187684462338048/6rwlM7yH?format=png&name=orig",
+                  "width": 1024
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2122187684462338048/6rwlM7yH?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 117,
+              "status": 200,
+              "title": "X. It’s what’s happening",
+              "unwound_url": "https://x.com/",
+              "url": "https://t.co/IdV0r7GVgj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122502172986544205",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117877988419375181",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @FreePGBPlz: 很抱歉沉寂许久，如今PGB今日正式复活！目前无法提供各种美味的土特色食品，非常抱歉。不过在一周后，沉寂许久的平壤美味槟榔有可能重新回归，敬请期待。\n\n如今我们预先开设推特群组，以供大家的交流。\n↓↓↓\nhttps://t.co/IdV0r7GVgj"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077732421488054272",
+        "conversation_id": "2117877988419375181",
+        "created_at": "2026-11-04T07:13:55.000Z",
+        "display_text_range": [
+          0,
+          124
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T08:13:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117877988419375181"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "From breaking news and entertainment to sports and politics, get the full story with all the live commentary.",
+              "display_url": "x.com/i/chat/group_j…",
+              "end": 124,
+              "expanded_url": "https://x.com/i/chat/group_join/g2117874904523755888/ahxyjzK5kz",
+              "images": [
+                {
+                  "height": 1024,
+                  "url": "https://pbs.twimg.com/news_img/2122187684462338048/6rwlM7yH?format=png&name=orig",
+                  "width": 1024
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2122187684462338048/6rwlM7yH?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 101,
+              "status": 200,
+              "title": "X. It’s what’s happening",
+              "unwound_url": "https://x.com/",
+              "url": "https://t.co/IdV0r7GVgj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117877988419375181",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 3899,
+          "like_count": 35,
+          "quote_count": 2,
+          "reply_count": 3,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "很抱歉沉寂许久，如今PGB今日正式复活！目前无法提供各种美味的土特色食品，非常抱歉。不过在一周后，沉寂许久的平壤美味槟榔有可能重新回归，敬请期待。\n\n如今我们预先开设推特群组，以供大家的交流。\n↓↓↓\nhttps://t.co/IdV0r7GVgj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-15T19:21:15.000Z",
+        "description": "ありますあります。\n人类如风般的自由，难道你也要干涉？                         本账号为粉丝账号，并非谁的附庸，谢绝波及无关者3q2x",
+        "id": "2044496192734666752",
+        "is_identity_verified": false,
+        "location": "三浦海峡",
+        "most_recent_tweet_id": "2122502172986544205",
+        "name": "ominous",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2044496192734666752/1776281725",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2044499678767812608/fAInAu5C_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 525,
+          "following_count": 152,
+          "like_count": 1953,
+          "listed_count": 1,
+          "media_count": 15,
+          "tweet_count": 1290
+        },
+        "url": "",
+        "username": "UWATCHLIFE",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-16T12:36:56.000Z",
+        "description": "",
+        "id": "2077732421488054272",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120088704706658400",
+        "name": "PGB",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077734428705771520/g4X7GxyP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 705,
+          "following_count": 5,
+          "like_count": 46,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 39
+        },
+        "url": "",
+        "username": "FreePGBPlz",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

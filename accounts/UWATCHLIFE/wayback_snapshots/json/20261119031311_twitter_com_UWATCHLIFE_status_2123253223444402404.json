@@ -1,0 +1,195 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2044496192734666752",
+    "conversation_id": "2123253223444402404",
+    "created_at": "2026-11-19T03:13:11.000Z",
+    "display_text_range": [
+      0,
+      65
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T04:13:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123253223444402404"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/UWATCHLIFE/sta…",
+          "end": 89,
+          "expanded_url": "https://twitter.com/UWATCHLIFE/status/2123037643248402939",
+          "start": 66,
+          "url": "https://t.co/AANjpFizcJ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123253223444402404",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123037643248402939",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "曾经某位倒卖壬在他们内部群里真情流露，说要往rc里面掺丁二醇，很多壬知道了这件事还执意去买这些所谓“优质药商”的药物，事我最蒙古的 https://t.co/AANjpFizcJ"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2044496192734666752",
+        "conversation_id": "2123253223444402404",
+        "created_at": "2026-11-19T03:13:11.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T04:13:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123253223444402404"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/UWATCHLIFE/sta…",
+              "end": 89,
+              "expanded_url": "https://twitter.com/UWATCHLIFE/status/2123037643248402939",
+              "start": 66,
+              "url": "https://t.co/AANjpFizcJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123253223444402404",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123037643248402939",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "曾经某位倒卖壬在他们内部群里真情流露，说要往rc里面掺丁二醇，很多壬知道了这件事还执意去买这些所谓“优质药商”的药物，事我最蒙古的 https://t.co/AANjpFizcJ"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2044496192734666752",
+        "conversation_id": "2123037643248402939",
+        "created_at": "2026-11-18T12:56:32.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T13:56:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123037643248402939"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ylgmxcb/status…",
+              "end": 63,
+              "expanded_url": "https://twitter.com/ylgmxcb/status/2123033226319155684",
+              "start": 40,
+              "url": "https://t.co/HqFQNmFj0i"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123037643248402939",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 383,
+          "like_count": 14,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123033226319155684",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "所以说不要相信任何一个倒卖壬，你为什么会相信一个倒卖壬不会诈骗你，因为心善吗？ https://t.co/HqFQNmFj0i"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-15T19:21:15.000Z",
+        "description": "ありますあります。\n人类如风般的自由，难道你也要干涉？                         本账号为粉丝账号，并非谁的附庸，谢绝波及无关者3q2x",
+        "id": "2044496192734666752",
+        "is_identity_verified": false,
+        "location": "三浦海峡",
+        "most_recent_tweet_id": "2123253223444402404",
+        "name": "ominous",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2044496192734666752/1776281725",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2044499678767812608/fAInAu5C_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 526,
+          "following_count": 152,
+          "like_count": 1962,
+          "listed_count": 1,
+          "media_count": 15,
+          "tweet_count": 1295
+        },
+        "url": "",
+        "username": "UWATCHLIFE",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

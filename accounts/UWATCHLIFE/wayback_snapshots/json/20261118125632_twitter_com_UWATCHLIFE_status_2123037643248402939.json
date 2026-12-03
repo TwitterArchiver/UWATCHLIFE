@@ -1,0 +1,398 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2044496192734666752",
+    "conversation_id": "2123037643248402939",
+    "created_at": "2026-11-18T12:56:32.000Z",
+    "display_text_range": [
+      0,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T13:56:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123037643248402939"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/ylgmxcb/status…",
+          "end": 63,
+          "expanded_url": "https://twitter.com/ylgmxcb/status/2123033226319155684",
+          "start": 40,
+          "url": "https://t.co/HqFQNmFj0i"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123037643248402939",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123033226319155684",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "所以说不要相信任何一个倒卖壬，你为什么会相信一个倒卖壬不会诈骗你，因为心善吗？ https://t.co/HqFQNmFj0i"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1199,
+        "media_key": "3_2123033212582838272",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXaHdWJbQAAQlpZ.jpg",
+        "width": 473
+      },
+      {
+        "height": 1200,
+        "media_key": "3_2123021230064508931",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXZ8j3yboAMMSZS.jpg",
+        "width": 302
+      },
+      {
+        "height": 866,
+        "media_key": "3_2123021309609422848",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXZ8ogHasAAdKKI.png",
+        "width": 782
+      },
+      {
+        "height": 1309,
+        "media_key": "3_2123029048976891904",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXaDq_gaYAAkNWP.jpg",
+        "width": 858
+      },
+      {
+        "height": 1458,
+        "media_key": "3_2123029186529165312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXaDy_7bgAAMOIp.jpg",
+        "width": 864
+      },
+      {
+        "height": 238,
+        "media_key": "3_2123029332952309760",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXaD7hZbYAAJQAh.png",
+        "width": 408
+      },
+      {
+        "height": 480,
+        "media_key": "3_2123033197265235968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXaHcdFbMAAJ78_.png",
+        "width": 398
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2044496192734666752",
+        "conversation_id": "2123037643248402939",
+        "created_at": "2026-11-18T12:56:32.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T13:56:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123037643248402939"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/ylgmxcb/status…",
+              "end": 63,
+              "expanded_url": "https://twitter.com/ylgmxcb/status/2123033226319155684",
+              "start": 40,
+              "url": "https://t.co/HqFQNmFj0i"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123037643248402939",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123033226319155684",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "所以说不要相信任何一个倒卖壬，你为什么会相信一个倒卖壬不会诈骗你，因为心善吗？ https://t.co/HqFQNmFj0i"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123033212582838272",
+            "3_2123021230064508931",
+            "3_2123021309609422848",
+            "3_2123029048976891904",
+            "3_2123029186529165312",
+            "3_2123029332952309760",
+            "3_2123033197265235968"
+          ]
+        },
+        "author_id": "2096605025653186560",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2123033226319155684",
+        "created_at": "2026-11-18T12:38:59.000Z",
+        "display_text_range": [
+          0,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T13:38:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123033226319155684"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "290801331",
+              "start": 7,
+              "username": "OutofDrugs"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/OaEwGGMQqS",
+              "end": 167,
+              "expanded_url": "https://x.com/ylgmxcb/status/2123033226319155684/photo/1",
+              "media_key": "3_2123033212582838272",
+              "start": 144,
+              "url": "https://t.co/OaEwGGMQqS"
+            },
+            {
+              "display_url": "pic.x.com/OaEwGGMQqS",
+              "end": 167,
+              "expanded_url": "https://x.com/ylgmxcb/status/2123033226319155684/photo/2",
+              "media_key": "3_2123021230064508931",
+              "start": 144,
+              "url": "https://t.co/OaEwGGMQqS"
+            },
+            {
+              "display_url": "pic.x.com/OaEwGGMQqS",
+              "end": 167,
+              "expanded_url": "https://x.com/ylgmxcb/status/2123033226319155684/photo/3",
+              "media_key": "3_2123021309609422848",
+              "start": 144,
+              "url": "https://t.co/OaEwGGMQqS"
+            },
+            {
+              "display_url": "pic.x.com/OaEwGGMQqS",
+              "end": 167,
+              "expanded_url": "https://x.com/ylgmxcb/status/2123033226319155684/photo/4",
+              "media_key": "3_2123029048976891904",
+              "start": 144,
+              "url": "https://t.co/OaEwGGMQqS"
+            },
+            {
+              "display_url": "pic.x.com/OaEwGGMQqS",
+              "end": 167,
+              "expanded_url": "https://x.com/ylgmxcb/status/2123033226319155684/photo/5",
+              "media_key": "3_2123029186529165312",
+              "start": 144,
+              "url": "https://t.co/OaEwGGMQqS"
+            },
+            {
+              "display_url": "pic.x.com/OaEwGGMQqS",
+              "end": 167,
+              "expanded_url": "https://x.com/ylgmxcb/status/2123033226319155684/photo/6",
+              "media_key": "3_2123029332952309760",
+              "start": 144,
+              "url": "https://t.co/OaEwGGMQqS"
+            },
+            {
+              "display_url": "pic.x.com/OaEwGGMQqS",
+              "end": 167,
+              "expanded_url": "https://x.com/ylgmxcb/status/2123033226319155684/photo/7",
+              "media_key": "3_2123033197265235968",
+              "start": 144,
+              "url": "https://t.co/OaEwGGMQqS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123033226319155684",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123033212582838272"
+          },
+          {
+            "media_key": "3_2123021230064508931"
+          },
+          {
+            "media_key": "3_2123021309609422848"
+          },
+          {
+            "media_key": "3_2123029048976891904"
+          },
+          {
+            "media_key": "3_2123029186529165312"
+          },
+          {
+            "media_key": "3_2123029332952309760"
+          },
+          {
+            "media_key": "3_2123033197265235968"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 63,
+          "like_count": 2,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "已确认TG频道@OutofDrugs存在诈骗与倒卖chemlogix普瑞的行为\n\n因有人指出是梁硕小号，原料革命宣传部不建议购买该频道相关人员售卖的任何产品，请自行甄别风险\n\n原料革命宣传部致力于分享可靠的信息与建立互信，不对相关人员的道德水平做出评价，仅刊出相关人员的言论以供留档参考 https://t.co/OaEwGGMQqS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-15T19:21:15.000Z",
+        "description": "ありますあります。\n人类如风般的自由，难道你也要干涉？                         本账号为粉丝账号，并非谁的附庸，谢绝波及无关者3q2x",
+        "id": "2044496192734666752",
+        "is_identity_verified": false,
+        "location": "三浦海峡",
+        "most_recent_tweet_id": "2123037643248402939",
+        "name": "ominous",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2044496192734666752/1776281725",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2044499678767812608/fAInAu5C_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 525,
+          "following_count": 152,
+          "like_count": 1957,
+          "listed_count": 1,
+          "media_count": 15,
+          "tweet_count": 1294
+        },
+        "url": "",
+        "username": "UWATCHLIFE",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-06T14:23:43.000Z",
+        "description": "原料革命是一个致力于提供药物信息，消除信息差所导致的不平等的在药圈活动的组织。\n本账号即代表，为原料革命的最重要一环——宣传，所兢兢业业的人们。\n原料革命下属低价药商：@freepgbplz\n原料革命自由宣传部：@freedogdrum\n原料革命最锋利的剑：@UWATCHLIFE",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 95,
+                "start": 84,
+                "username": "freepgbplz"
+              },
+              {
+                "end": 118,
+                "start": 106,
+                "username": "freedogdrum"
+              },
+              {
+                "end": 140,
+                "start": 129,
+                "username": "UWATCHLIFE"
+              }
+            ]
+          }
+        },
+        "id": "2096605025653186560",
+        "is_identity_verified": false,
+        "location": "OD圈",
+        "most_recent_tweet_id": "2123033226319155684",
+        "name": "原料革命宣传部",
+        "pinned_tweet_id": "2096964371150999637",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2096605025653186560/1788779650",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096919871372369920/iFcW2t6E_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 883,
+          "following_count": 54,
+          "like_count": 136,
+          "listed_count": 1,
+          "media_count": 14,
+          "tweet_count": 91
+        },
+        "url": "",
+        "username": "ylgmxcb",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

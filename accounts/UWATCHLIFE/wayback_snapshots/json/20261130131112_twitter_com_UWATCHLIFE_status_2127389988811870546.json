@@ -1,0 +1,177 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2044496192734666752",
+    "conversation_id": "2127351448950518166",
+    "created_at": "2026-11-30T13:11:12.000Z",
+    "display_text_range": [
+      14,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T14:11:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127389988811870546"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1985165448825196544",
+          "start": 0,
+          "username": "tapioka05057"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127389988811870546",
+    "in_reply_to_user_id": "1985165448825196544",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127351448950518166",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@tapioka05057 发生什么力"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2127351448950518166].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2127351448950518166",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2127351448950518166"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2044496192734666752",
+        "conversation_id": "2127351448950518166",
+        "created_at": "2026-11-30T13:11:12.000Z",
+        "display_text_range": [
+          14,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T14:11:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127389988811870546"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1985165448825196544",
+              "start": 0,
+              "username": "tapioka05057"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127389988811870546",
+        "in_reply_to_user_id": "1985165448825196544",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127351448950518166",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@tapioka05057 发生什么力"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-15T19:21:15.000Z",
+        "description": "ありますあります。\n人类如风般的自由，难道你也要干涉？                         本账号为粉丝账号，并非谁的附庸，谢绝波及无关者3q2x",
+        "id": "2044496192734666752",
+        "is_identity_verified": false,
+        "location": "三浦海峡",
+        "most_recent_tweet_id": "2127389988811870546",
+        "name": "ominous",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2044496192734666752/1776281725",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2044499678767812608/fAInAu5C_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 540,
+          "following_count": 151,
+          "like_count": 1976,
+          "listed_count": 1,
+          "media_count": 15,
+          "tweet_count": 1301
+        },
+        "url": "",
+        "username": "UWATCHLIFE",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-03T02:01:50.000Z",
+        "description": "yongyouziji",
+        "id": "1985165448825196544",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2103533094980698448",
+        "name": "ふうか🫧",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1985165448825196544/1778583268",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060106231742955520/TGN7uY0b_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 111,
+          "following_count": 145,
+          "like_count": 840,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 65
+        },
+        "url": "",
+        "username": "tapioka05057",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

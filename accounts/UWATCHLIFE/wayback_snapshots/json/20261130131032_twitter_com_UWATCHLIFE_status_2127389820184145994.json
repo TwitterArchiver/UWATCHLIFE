@@ -1,0 +1,373 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "2044496192734666752",
+    "conversation_id": "2127389820184145994",
+    "created_at": "2026-11-30T13:10:32.000Z",
+    "display_text_range": [
+      0,
+      111
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T14:10:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127389820184145994"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2077732421488054272",
+          "start": 3,
+          "username": "FreePGBPlz"
+        }
+      ],
+      "urls": [
+        {
+          "description": "You are invited to a group chat on Telegram. Click to",
+          "display_url": "t.me/+H8VT17ec2Sc3N…",
+          "end": 85,
+          "expanded_url": "https://t.me/+H8VT17ec2Sc3NWVh",
+          "images": [
+            {
+              "height": 256,
+              "url": "https://pbs.twimg.com/news_img/2125797354104348672/u8pbz4vx?format=png&name=orig",
+              "width": 256
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2125797354104348672/u8pbz4vx?format=png&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 62,
+          "status": 200,
+          "title": "Join group chat on Telegram",
+          "unwound_url": "https://t.me/+H8VT17ec2Sc3NWVh",
+          "url": "https://t.co/S6BBJRylYu"
+        },
+        {
+          "description": "From breaking news and entertainment to sports and politics, get the full story with all the live commentary.",
+          "display_url": "x.com/i/chat/group_j…",
+          "end": 111,
+          "expanded_url": "https://x.com/i/chat/group_join/g2117874904523755888/3mN5V6JM8b",
+          "images": [
+            {
+              "height": 1260,
+              "url": "https://pbs.twimg.com/news_img/2127261363806392320/F1glE_jK?format=png&name=orig",
+              "width": 2400
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2127261363806392320/F1glE_jK?format=png&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 88,
+          "status": 200,
+          "title": "X. It’s what’s happening",
+          "unwound_url": "https://x.com/",
+          "url": "https://t.co/HfZRMfYOYm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127389820184145994",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127331053924917517",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @FreePGBPlz: 一种罕见的新美食，mdpcpy来了哦，22软妹币一颗~\n\n详细介绍可以看我们的群组：\n电报：https://t.co/S6BBJRylYu\nX：https://t.co/HfZRMfYOYm"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2044496192734666752",
+        "conversation_id": "2127389820184145994",
+        "created_at": "2026-11-30T13:10:32.000Z",
+        "display_text_range": [
+          0,
+          111
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T14:10:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127389820184145994"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2077732421488054272",
+              "start": 3,
+              "username": "FreePGBPlz"
+            }
+          ],
+          "urls": [
+            {
+              "description": "You are invited to a group chat on Telegram. Click to",
+              "display_url": "t.me/+H8VT17ec2Sc3N…",
+              "end": 85,
+              "expanded_url": "https://t.me/+H8VT17ec2Sc3NWVh",
+              "images": [
+                {
+                  "height": 256,
+                  "url": "https://pbs.twimg.com/news_img/2125797354104348672/u8pbz4vx?format=png&name=orig",
+                  "width": 256
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2125797354104348672/u8pbz4vx?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 62,
+              "status": 200,
+              "title": "Join group chat on Telegram",
+              "unwound_url": "https://t.me/+H8VT17ec2Sc3NWVh",
+              "url": "https://t.co/S6BBJRylYu"
+            },
+            {
+              "description": "From breaking news and entertainment to sports and politics, get the full story with all the live commentary.",
+              "display_url": "x.com/i/chat/group_j…",
+              "end": 111,
+              "expanded_url": "https://x.com/i/chat/group_join/g2117874904523755888/3mN5V6JM8b",
+              "images": [
+                {
+                  "height": 1260,
+                  "url": "https://pbs.twimg.com/news_img/2127261363806392320/F1glE_jK?format=png&name=orig",
+                  "width": 2400
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2127261363806392320/F1glE_jK?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 88,
+              "status": 200,
+              "title": "X. It’s what’s happening",
+              "unwound_url": "https://x.com/",
+              "url": "https://t.co/HfZRMfYOYm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127389820184145994",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127331053924917517",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @FreePGBPlz: 一种罕见的新美食，mdpcpy来了哦，22软妹币一颗~\n\n详细介绍可以看我们的群组：\n电报：https://t.co/S6BBJRylYu\nX：https://t.co/HfZRMfYOYm"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2077732421488054272",
+        "conversation_id": "2127331053924917517",
+        "created_at": "2026-11-30T09:17:01.000Z",
+        "display_text_range": [
+          0,
+          95
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T10:17:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127331053924917517"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "You are invited to a group chat on Telegram. Click to",
+              "display_url": "t.me/+H8VT17ec2Sc3N…",
+              "end": 69,
+              "expanded_url": "https://t.me/+H8VT17ec2Sc3NWVh",
+              "images": [
+                {
+                  "height": 256,
+                  "url": "https://pbs.twimg.com/news_img/2125797354104348672/u8pbz4vx?format=png&name=orig",
+                  "width": 256
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2125797354104348672/u8pbz4vx?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 46,
+              "status": 200,
+              "title": "Join group chat on Telegram",
+              "unwound_url": "https://t.me/+H8VT17ec2Sc3NWVh",
+              "url": "https://t.co/S6BBJRylYu"
+            },
+            {
+              "description": "From breaking news and entertainment to sports and politics, get the full story with all the live commentary.",
+              "display_url": "x.com/i/chat/group_j…",
+              "end": 95,
+              "expanded_url": "https://x.com/i/chat/group_join/g2117874904523755888/3mN5V6JM8b",
+              "images": [
+                {
+                  "height": 1260,
+                  "url": "https://pbs.twimg.com/news_img/2127261363806392320/F1glE_jK?format=png&name=orig",
+                  "width": 2400
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2127261363806392320/F1glE_jK?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 72,
+              "status": 200,
+              "title": "X. It’s what’s happening",
+              "unwound_url": "https://x.com/",
+              "url": "https://t.co/HfZRMfYOYm"
+            },
+            {
+              "display_url": "x.com/FreePGBPlz/sta…",
+              "end": 119,
+              "expanded_url": "https://twitter.com/FreePGBPlz/status/2117877988419375181",
+              "start": 96,
+              "url": "https://t.co/oP9VCcnGoY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127331053924917517",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 432,
+          "like_count": 10,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117877988419375181",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "一种罕见的新美食，mdpcpy来了哦，22软妹币一颗~\n\n详细介绍可以看我们的群组：\n电报：https://t.co/S6BBJRylYu\nX：https://t.co/HfZRMfYOYm https://t.co/oP9VCcnGoY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2026-04-15T19:21:15.000Z",
+        "description": "ありますあります。\n人类如风般的自由，难道你也要干涉？                         本账号为粉丝账号，并非谁的附庸，谢绝波及无关者3q2x",
+        "id": "2044496192734666752",
+        "is_identity_verified": false,
+        "location": "三浦海峡",
+        "most_recent_tweet_id": "2127389820184145994",
+        "name": "ominous",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2044496192734666752/1776281725",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2044499678767812608/fAInAu5C_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 540,
+          "following_count": 151,
+          "like_count": 1974,
+          "listed_count": 1,
+          "media_count": 15,
+          "tweet_count": 1300
+        },
+        "url": "",
+        "username": "UWATCHLIFE",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-16T12:36:56.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+H8VT17ec2Sc3N…",
+                "end": 23,
+                "expanded_url": "https://t.me/+H8VT17ec2Sc3NWVh",
+                "start": 0,
+                "url": "https://t.co/lVHwvYvjRc"
+              }
+            ]
+          }
+        },
+        "id": "2077732421488054272",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127347311961653750",
+        "name": "PGB",
+        "pinned_tweet_id": "2127331053924917517",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077734428705771520/g4X7GxyP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 858,
+          "following_count": 6,
+          "like_count": 59,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 53
+        },
+        "url": "https://t.co/lVHwvYvjRc",
+        "username": "FreePGBPlz",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
